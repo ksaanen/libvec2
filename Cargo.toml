@@ -1,0 +1,9 @@
+[package]
+name = "libvec2"
+version = "0.1.0"
+edition = "2024"
+description = "Small vec2 library"
+repository = "https://github.com/ksaanen/libvec2"
+license-file = "LICENSE"
+
+[dependencies]
